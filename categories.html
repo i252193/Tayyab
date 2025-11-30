@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      a {
+        color: black;
+        text-decoration: none;
+        width: 100%;
+      }
+      button {
+        width: 200px;
+        height: 30px;
+        border: none;
+        border-radius: 20px;
+        background-color: rgb(11, 115, 11);
+        color: white;
+      }
+      button:hover {
+        background-color: rgb(6, 68, 6);
+      }
+      p {
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <li style="display: flex">
+      <ol>
+        <a href="home.html">MYSHOP</a>
+      </ol>
+      <ol>
+        <a href="home.html">Home</a>
+      </ol>
+      <ol>
+        <a href="bestsellers.html">BestSellers</a>
+      </ol>
+      <ol>
+        <a href="categories.html">Categories</a>
+      </ol>
+      <ol>
+        <input type="text" placeholder="Search" style="width: 200px" />
+      </ol>
+      <ol>
+        <a href="cart.html"><img src="cart.jpg" alt="" width="30px" height="30px" style="margin-left:500px;"></a>
+      </ol>
+    </li>
+    <h1 style="text-align: center">Categories</h1>
+
+    <div
+      style="
+        display: grid;
+        grid-template-rows: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
+      "
+    >
+      <a href="home.html">
+        <div style="width: 70%; margin: 20px">
+          <img
+            src="logohm1.png"
+            alt=""
+            style="
+              width: 100%;
+              height: 200px;
+              border: solid rgb(14, 15, 14) 2px;
+              border-radius: 20px;
+            "
+          />
+        
+        </div>
+      </a>
+      <a href="home.html">
+        <div style="width: 70%; margin: 20px">
+          <img
+            src="logohm2.png"
+            alt=""
+            style="
+              width: 100%;
+              height: 200px;
+              border: solid rgb(14, 15, 14) 2px;
+              border-radius: 20px;
+            "
+          />
+        </div>
+      </a>
+      <a href="home.html">
+        <div style="width: 70%; margin: 20px">
+          <img
+            src="logohm3.png"
+            alt=""
+            style="
+              width: 100%;
+              height: 200px;
+              border: solid rgb(14, 15, 14) 2px;
+              border-radius: 20px;
+            "
+          />
+        </div>
+      </a>
+      <a href="home.html">
+        <div style="width: 70%; margin: 20px">
+          <img
+            src="logohm4.png"
+            alt=""
+            style="
+              width: 100%;
+              height: 200px;
+              border: solid rgb(14, 15, 14) 2px;
+              border-radius: 20px;
+            "
+          />
+        </div>
+      </a>
+      <a href="home.html">
+        <div style="width: 70%; margin: 20px">
+          <img
+            src="logohm5.png"
+            alt=""
+            style="
+              width: 100%;
+              height: 200px;
+              border: solid rgb(14, 15, 14) 2px;
+              border-radius: 20px;
+            "
+          />
+        </div>
+      </a>
+      <a href="home.html">
+        <div style="width: 70%; margin: 20px">
+          <img
+            src="logohm6.png"
+            alt=""
+            style="
+              width: 100%;
+              height: 200px;
+              border: solid rgb(14, 15, 14) 2px;
+              border-radius: 20px;
+            "
+          />
+        </div>
+      </a>
+    </div>
+
+    <div>
+      <li style="display: flex; margin-left: 1040px">
+        <ul style="font-size: 20px">
+          <a href="about.html">About</a>
+        </ul>
+        <ul style="font-size: 20px">
+          <a href="contact.html">Contact</a>
+        </ul>
+      </li>
+    </div>
+    <script>
+      function show(i) {
+        if (i == 1) {
+          alert("shoe1 is added to the cart");
+        } else if (i == 2) {
+          alert("shoe2 is added to the cart");
+        } else {
+          alert("shoe3 is added to the cart");
+        }
+      }
+    </script>
+  </body>
+</html>
